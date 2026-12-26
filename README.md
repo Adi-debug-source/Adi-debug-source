@@ -1,7 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/portrait-light.svg">
-  <img src="assets/portrait-light.svg" width="280" alt="Portrait of Aditya Kumar drawn in code symbols, brackets, slashes and hash marks set in a monospace grid">
+  <img src="assets/portrait-light.svg" width="270" alt="Portrait of Aditya Kumar drawn in code symbols, brackets, slashes and hash marks set in a monospace grid">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-light.svg">
+  <img src="assets/card-light.svg" width="500" alt="A short Swift struct. Aditya is an AI engineer who studied Computer Science and AI, lives in Pembrokeshire, Wales, and counts tokens, projects and tests. Next: Immaculate, early 2027. His sleep function says: to do, after one more commit.">
 </picture>
 
 ### Aditya Kumar
